@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Knight Adventure Game - Waiting List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⚔️ Knight Adventure Game</h1>
+    <p>Get ready! The adventure begins soon...</p>
+  </header>
+
+  <!-- Countdown -->
+  <section class="countdown">
+    <div class="time-box" id="days">0 <span>Days</span></div>
+    <div class="time-box" id="hours">0 <span>Hours</span></div>
+    <div class="time-box" id="minutes">0 <span>Minutes</span></div>
+    <div class="time-box" id="seconds">0 <span>Seconds</span></div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <h2>Game Sneak Peek 🖼️</h2>
+    <img src="images/fish.png" alt="Knight Adventure Screenshot">
+    <img src="images/forest2.png" alt="Knight Adventure Screenshot">
+    <img src="images/forest3.png" alt="Knight Adventure Screenshot">
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span id="closeBtn">&times;</span>
+    <img id="lightboxImg" src="" alt="Enlarged Screenshot">
+    <a class="prev">&#10094;</a>
+    <a class="next">&#10095;</a>
+  </div>
+
+  <!-- Comments -->
+  <section class="comments">
+    <h2>What Players Are Saying 💬</h2>
+    <div id="commentList"></div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About the Game</h2>
+    <p>
+      Knight Adventure Game takes you on a dark and mysterious journey through enchanted lands, 
+      where danger lurks at every turn. As a brave knight, you must fight monsters, 
+      solve puzzles, and uncover the secrets hidden deep within the shadows.
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Epic Features</h2>
+    <ul>
+      <li>🧐 Intriguing storyline with unexpected twists</li>
+      <li>🌌 Dark fantasy environments</li>
+      <li>🤷‍♀️ Different endings depending on your choices</li>
+      <li>🏆 Pixel art style with stunning visuals</li>
+    </ul>
+  </section>
+
+  <!-- Future Plans -->
+  <section class="future">
+    <h2>Future Games</h2>
+    <p>
+      This is only the beginning! Join our community to help shape upcoming games. 
+      Together, we’ll build more adventures filled with mystery, courage, and danger.
+    </p>
+  </section>
+
+    <!-- Register -->
+  <section class="register">
+    <h2>Join the Community 🎮</h2>
+    <p>Be the first to play & help us build more games!</p>
+    <form id="registerForm">
+      <input type="text" id="username" placeholder="Enter your name" required><br>
+      <input type="email" id="email" placeholder="Enter your email" required><br>
+      <button type="submit">Register</button>
+    </form>
+    <p id="registerMsg"></p>
+  </section>
+
+
+  <footer>
+    <p>© 2025 Knight Adventure Game | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
